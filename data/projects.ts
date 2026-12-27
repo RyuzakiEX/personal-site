@@ -44,4 +44,20 @@ export const projects: ProjectEntry[] = [
     stack: ["React", "Vercel"],
     url: "https://ladyg-ryu-proposal.vercel.app/",
   },
+  {
+    title: "Where'd My Money Go",
+    description:
+      "A budgeting app that shows what's safe to spend after upcoming bills and savings, not just what you've already spent. Tracks accounts, transactions, budgets and savings goals, with a no-sign-up demo filled with sample data.",
+    stack: [
+      "Next.js",
+      "TypeScript",
+      "Supabase",
+      "PostgreSQL",
+      "Tailwind CSS",
+      "shadcn/ui",
+      "Recharts",
+      "Vercel",
+    ],
+    url: "https://whered-my-money-go.vercel.app/goals",
+  },
 ];
