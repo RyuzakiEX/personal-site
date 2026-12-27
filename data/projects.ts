@@ -8,6 +8,22 @@ export interface ProjectEntry {
 
 export const projects: ProjectEntry[] = [
   {
+    title: "Where'd My Money Go",
+    description:
+      "A budgeting app that shows what's safe to spend after upcoming bills and savings, not just what you've already spent. Tracks accounts, transactions, budgets and savings goals, with a no-sign-up demo filled with sample data.",
+    stack: [
+      "Next.js",
+      "TypeScript",
+      "Supabase",
+      "PostgreSQL",
+      "Tailwind CSS",
+      "shadcn/ui",
+      "Recharts",
+      "Vercel",
+    ],
+    url: "https://whered-my-money-go.vercel.app/goals",
+  },
+  {
     title: "Personal Portfolio",
     description:
       "My personal portfolio site built with Next.js and TypeScript, featuring an interactive Three.js robot that follows your cursor and reacts to each section, smooth 3D page transitions, and a contact form.",
@@ -43,21 +59,5 @@ export const projects: ProjectEntry[] = [
       'A playful wedding proposal app built for my girlfriend, posing the big yes-or-no question. Hover over "No" and it dodges away, and pressing "Yes" triggers a joyful celebration animation.',
     stack: ["React", "Vercel"],
     url: "https://ladyg-ryu-proposal.vercel.app/",
-  },
-  {
-    title: "Where'd My Money Go",
-    description:
-      "A budgeting app that shows what's safe to spend after upcoming bills and savings, not just what you've already spent. Tracks accounts, transactions, budgets and savings goals, with a no-sign-up demo filled with sample data.",
-    stack: [
-      "Next.js",
-      "TypeScript",
-      "Supabase",
-      "PostgreSQL",
-      "Tailwind CSS",
-      "shadcn/ui",
-      "Recharts",
-      "Vercel",
-    ],
-    url: "https://whered-my-money-go.vercel.app/goals",
   },
 ];
